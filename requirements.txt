@@ -1,0 +1,9 @@
+reflex
+fastapi
+uvicorn
+pypdf
+sentence-transformers
+chromadb
+google-generativeai
+python-dotenv
+httpx

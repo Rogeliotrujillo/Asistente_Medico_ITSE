@@ -1,0 +1,13 @@
+.states
+.web
+*.db
+assets/external/
+*.py[cod]
+venv/
+chroma_db/
+__pycache__/
+.web/
+.states/
+reflex.db
+.env
+*.log

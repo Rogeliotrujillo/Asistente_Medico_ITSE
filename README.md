@@ -31,6 +31,8 @@ python indexar.py
 Ejecutar: 
 Terminal 1 — Backend:
 uvicorn backend:app --host 0.0.0.0 --port 8001 --reload
+o tambien: uvicorn backend:app --host 127.0.0.1 --port 8001
+
 
 Terminal 2 — Frontend:
 reflex run
